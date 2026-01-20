@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dairy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky">
+    <h1 class="title">teja Milk Comes from a Cow</h1>
+    <p class="subtitle">Cartoon story of a cow, milking machine, and milk bottle</p>
+  </div>
+
+  <main class="scene">
+    <!-- Cow -->
+    <section class="cow-area">
+      <div class="cow">
+        <div class="cow-body"></div>
+        <div class="cow-head">
+          <div class="cow-eye left"></div>
+          <div class="cow-eye right"></div>
+          <div class="cow-nose"></div>
+        </div>
+        <div class="cow-legs">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="cow-udder">
+          <div class="teat"></div>
+          <div class="teat"></div>
+          <div class="teat"></div>
+          <div class="teat"></div>
+        </div>
+        <div class="cow-tail"></div>
+      </div>
+      <p class="caption">
+        The happy **cow** stands calmly while the milking machine gently takes the milk. 
+      </p>
+    </section>
+
+    <!-- Milking machine and pipes -->
+    <section class="machine-area">
+      <div class="machine">
+        <div class="machine-top"></div>
+        <div class="machine-body">
+          <div class="light"></div>
+          <div class="light"></div>
+        </div>
+      </div>
+
+      <div class="pipe">
+        <div class="milk-flow"></div>
+      </div>
+
+      <div class="bottle">
+        <div class="bottle-neck"></div>
+        <div class="bottle-body">
+          <div class="milk-level" id="milkLevel"></div>
+        </div>
+      </div>
+
+      <p class="caption">
+        The milking machine pulls milk through the tube and slowly fills the **bottle**.
+      </p>
+      <button id="startButton" class="start-btn">
+        Start Milking Animation
+      </button>
+    </section>
+  </main>
+
+  <section class="steps">
+    <h2>Milk journey steps</h2>
+    <ol>
+      <li>The **cow** eats grass and makes milk in her udder.</li>
+      <li>A soft milking cup is placed on the udder and connected to the machine.</li>
+      <li>The machine gently squeezes and releases to take the milk.[web:7]</li>
+      <li>Milk travels through the pipe into the clean bottle.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>Educational cartoon demo for kids.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

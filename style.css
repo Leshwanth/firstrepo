@@ -1,0 +1,382 @@
+/* style.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(#a0e9ff, #ffffff);
+  color: #333;
+}
+
+/* Top sky bar */
+.sky {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.title {
+  font-size: 2rem;
+  color: #215b33;
+}
+
+.subtitle {
+  margin-top: 0.25rem;
+  color: #35694a;
+}
+
+/* Main scene layout */
+.scene {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.5rem;
+}
+
+/* Cow area */
+.cow-area,
+.machine-area {
+  flex: 1 1 280px;
+  max-width: 500px;
+}
+
+.cow-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.caption {
+  text-align: center;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+/* Cartoon cow */
+.cow {
+  position: relative;
+  width: 200px;
+  height: 150px;
+  margin-top: 1rem;
+  animation: cow-breathe 3s ease-in-out infinite;
+}
+
+.cow-body {
+  position: absolute;
+  width: 160px;
+  height: 110px;
+  background: #ffffff;
+  border-radius: 80px;
+  border: 3px solid #333;
+  left: 20px;
+  top: 30px;
+  box-shadow: 0 5px 0 rgba(0, 0, 0, 0.1);
+}
+
+.cow-head {
+  position: absolute;
+  width: 80px;
+  height: 70px;
+  background: #ffffff;
+  border-radius: 50px;
+  border: 3px solid #333;
+  left: -10px;
+  top: 30px;
+}
+
+.cow-eye {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #333;
+  border-radius: 50%;
+  top: 20px;
+}
+
+.cow-eye.left {
+  left: 18px;
+}
+
+.cow-eye.right {
+  right: 18px;
+}
+
+.cow-nose {
+  position: absolute;
+  width: 50px;
+  height: 28px;
+  background: #ffb4b4;
+  border-radius: 40px;
+  bottom: 5px;
+  left: 15px;
+}
+
+.cow-legs span {
+  position: absolute;
+  width: 12px;
+  height: 40px;
+  background: #ffffff;
+  border: 3px solid #333;
+  border-radius: 10px;
+  bottom: 0;
+}
+
+.cow-legs span:nth-child(1) {
+  left: 30px;
+}
+.cow-legs span:nth-child(2) {
+  left: 60px;
+}
+.cow-legs span:nth-child(3) {
+  left: 110px;
+}
+.cow-legs span:nth-child(4) {
+  left: 140px;
+}
+
+.cow-udder {
+  position: absolute;
+  width: 60px;
+  height: 35px;
+  background: #ffb4d0;
+  border-radius: 30px;
+  border: 3px solid #333;
+  bottom: 5px;
+  left: 80px;
+}
+
+.teat {
+  position: absolute;
+  width: 8px;
+  height: 14px;
+  background: #ff8fb3;
+  border-radius: 10px;
+  bottom: -10px;
+}
+
+.teat:nth-child(1) {
+  left: 8px;
+}
+.teat:nth-child(2) {
+  left: 20px;
+}
+.teat:nth-child(3) {
+  left: 32px;
+}
+.teat:nth-child(4) {
+  left: 44px;
+}
+
+.cow-tail {
+  position: absolute;
+  width: 40px;
+  height: 8px;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 3px solid #333;
+  right: -15px;
+  top: 60px;
+  transform-origin: left center;
+  animation: tail-swing 1.4s ease-in-out infinite;
+}
+
+/* Machine + bottle */
+.machine-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.machine {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.machine-top {
+  width: 90px;
+  height: 20px;
+  background: #8ac4ff;
+  border-radius: 10px 10px 0 0;
+  border: 3px solid #333;
+}
+
+.machine-body {
+  width: 90px;
+  height: 70px;
+  background: #d2e9ff;
+  border-radius: 0 0 15px 15px;
+  border: 3px solid #333;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.machine-body .light {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffeb3b;
+  box-shadow: 0 0 6px rgba(255, 235, 59, 0.7);
+}
+
+/* Pipe and milk flow */
+.pipe {
+  position: relative;
+  width: 160px;
+  height: 24px;
+  margin-top: 1.2rem;
+  border-radius: 12px;
+  background: #e0f2ff;
+  border: 3px solid #333;
+  overflow: hidden;
+}
+
+.milk-flow {
+  position: absolute;
+  height: 100%;
+  width: 40%;
+  background: repeating-linear-gradient(
+    90deg,
+    #ffffff,
+    #ffffff 8px,
+    #b3e5fc 8px,
+    #b3e5fc 16px
+  );
+  transform: translateX(-100%);
+}
+
+/* Bottle */
+.bottle {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottle-neck {
+  width: 40px;
+  height: 20px;
+  border: 3px solid #333;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.bottle-body {
+  width: 80px;
+  height: 120px;
+  border: 3px solid #333;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.milk-level {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0%;
+  background: #ffffff;
+  transition: height 4s linear;
+}
+
+/* Steps section */
+.steps {
+  padding: 1.5rem;
+  background: #f4fff4;
+  border-top: 2px solid #d4edd4;
+  margin-top: 1rem;
+}
+
+.steps h2 {
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.steps ol {
+  max-width: 650px;
+  margin: 0 auto;
+  padding-left: 1.25rem;
+}
+
+.steps li {
+  margin-bottom: 0.4rem;
+}
+
+/* Button */
+.start-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #2e7d32;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background 0.2s;
+}
+
+.start-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #2e7d32;
+  background: #43a047;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 0.75rem;
+  font-size: 0.8rem;
+  color: #555;
+}
+
+/* Animations */
+@keyframes cow-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes tail-swing {
+  0% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(10deg);
+  }
+}
+
+.flowing {
+  animation: pipe-flow 4s linear forwards;
+}
+
+@keyframes pipe-flow {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .scene {
+    flex-direction: column;
+    align-items: center;
+  }
+}
